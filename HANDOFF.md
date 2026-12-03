@@ -156,6 +156,8 @@ Cross-check the course report against the integrated public source audit, result
 - Validation: reproduced the baseline, sensitivity and candidate-set runs in an isolated verification directory. All 27 data, result and figure hashes matched, the frozen input digest matched, seven sensitivity tests and the independent baseline verifier passed, and dependencies checked out. Verified the GLM benchmark margins and Qwen failure descriptions against their source records.
 - Next: review the public evidence PR. For any task pilot, verify the candidate's configuration and terms, then test actual writes, stored deadlines and acknowledgements on matched requests. The original benchmarks and current scope do not establish deployment readiness.
 
+- PR: [#14](https://github.com/irisli0926/cee5980-ai-model-selection/pull/14).
+
 ### Entry template
 
 Copy this template for your own branch; preserve existing entries.
