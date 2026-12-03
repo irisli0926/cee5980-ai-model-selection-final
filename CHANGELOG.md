@@ -1,5 +1,11 @@
 # Change log
 
+## Apply the feasibility boundary to the next model test (2026-12-03)
+
+Published the candidate-set audit and independent review in a branch limited to public evidence. The audit now states what to test first at the existing screen limits, the smallest separate performance or latency relaxation if GLM-4.6 is ineligible, and the key observations for a task-specific test. Included the separate synthetic Qwen fixtures, trial logs and scoring protocol. The illustrative decisions, candidate definition, frozen snapshot and baseline code remain the recorded specifications.
+
+Reproduced the baseline, sensitivity and candidate-set runs with 27 identical data, result and figure hashes. The independent baseline verifier, seven sensitivity tests and dependency check passed. Checked the GLM-4.6 margins against the frozen row and the Qwen failure examples against the saved trial logs.
+
 ## Independent submission audit and current method status (2026-11-21)
 
 Corrected stale pending-integration and review-status wording in the sensitivity guide while preserving its historical task-start and cross-review notes. Added a revision-specific public analysis audit that separates integrated main from the unmerged candidate-set extension. No raw data, code, value functions, weights, thresholds or numerical artifacts changed. Course-report findings and participant-specific calculations remain in ignored local materials.

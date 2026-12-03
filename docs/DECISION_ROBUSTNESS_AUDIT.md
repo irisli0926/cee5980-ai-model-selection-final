@@ -23,6 +23,12 @@ At a given benchmark P95 ceiling, take the largest clarification score among con
 
 In the 66-row baseline, a 15 s P95 ceiling permits up to 58% clarification. Retaining a 60% minimum first requires 17.66 s. When GLM-4.6 is admitted, the 15 s ceiling permits up to 63%, and the 60% minimum first becomes feasible at 13.50 s. This is a 5 percentage-point change in the maximum clarification score at 15 s, or a 4.16 s reduction in the minimum benchmark P95 ceiling at 60%. Omitting the two flagged rows leaves the corresponding step functions unchanged in these scenarios. The units and boundaries describe benchmark screening. Task-specific tail latency requires measurement in the target serving environment.
 
+## Using the boundary to choose the next test
+
+If the four illustrative limits are held fixed, verify that the GLM-4.6 evaluation mode corresponds to a configuration the team can actually test. Its snapshot clarification score is 3.00 percentage points above the 60% floor, and its benchmark P95 is 1.50 s below the 15 s ceiling. If that configuration is ineligible, the baseline screen stays empty. With the other limits fixed, keeping the 60% floor would require a ceiling of at least 17.66 s to admit xLAM-2-32b-fc-r. Keeping 15 s would require a floor of at most 58% to admit Claude-Opus-4-5-20251101. These alternatives identify which requirement the team would have to reconsider before it could use the benchmark shortlist.
+
+The task check should compare the candidate configurations on matched requests with a required deadline, an optional deadline, and a request that requires no tool. Check the first attempted write, the stored deadline with its time zone, and the acknowledgement after a successful save. A separate six-case synthetic Qwen pilot illustrates why these checks matter. It observed a shifted deadline and a premature write attempt on the local 2B configuration. The [scoring protocol](evidence/QWEN_SCORING_PROTOCOL.md) and [trial logs](evidence/qwen_sandbox_v2.json) document those runs. The BFCL candidates still require their own tests in the intended setup.
+
 ## What the weight grid can reveal
 
 Across the original 1,771 weight vectors, including ties among Pareto candidates, 13 of 30 structured and 11 of 22 clarification Pareto candidates maximize an additive score at least once. These counts describe the enumerated grid. An individual candidate can be excluded by the geometry of a linear weighted sum even with continuous weights [1].

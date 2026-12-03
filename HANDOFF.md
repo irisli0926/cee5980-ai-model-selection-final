@@ -150,6 +150,12 @@ Cross-check the course report against the integrated public source audit, result
 - Validation: reproduced `analysis.py`, `sensitivity.py` and the new audit in an isolated verification directory. The independent baseline verifier and all seven sensitivity unit tests passed. The 27 data, result and figure files were byte-identical after regeneration. An exact decimal cross-check confirmed the eight Pareto and feasibility sets, 224 selected joint-threshold cases and the midpoint example. Reviewed the rendered boundary figure.
 - Open and next: verify eligibility for the intended setting before treating GLM-4.6 as an accepted candidate. The cause of the zero-call pattern is undetermined. Use the exact boundary to discuss which requirements the team considers firm.
 
+### 2026-12-03 — work/irisli0926/robustness-evidence
+
+- Owner: irisli0926. Carried forward the candidate-set runner, scenario JSON, boundary figure and Xinrui's independent analysis audit, preserving authorship. Updated the README and audit guide with a conditional test order and added the separate synthetic local test logs and scoring protocol under `docs/evidence/`.
+- Validation: reproduced the baseline, sensitivity and candidate-set runs in an isolated verification directory. All 27 data, result and figure hashes matched, the frozen input digest matched, seven sensitivity tests and the independent baseline verifier passed, and dependencies checked out. Verified the GLM benchmark margins and Qwen failure descriptions against their source records.
+- Next: review the public evidence PR. For any task pilot, verify the candidate's configuration and terms, then test actual writes, stored deadlines and acknowledgements on matched requests. The original benchmarks and current scope do not establish deployment readiness.
+
 ### Entry template
 
 Copy this template for your own branch; preserve existing entries.

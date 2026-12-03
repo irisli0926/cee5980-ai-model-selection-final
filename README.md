@@ -33,7 +33,7 @@ The project includes a [BFCL source audit](docs/BFCL_GUIDE.md), [independently v
 - Four-objective Pareto sets: 30 and 22 configurations in the initial run.
 - Three illustrative preference profiles, weighted rankings, and an illustrative requirement screen.
 - Sensitivity over 1,771 weight vectors and 1,071 requirement pairs per workflow.
-- Four figures, descriptive summaries, machine-readable results, sensitivity checks and an executed baseline notebook.
+- Five figures, descriptive summaries, machine-readable results, sensitivity checks and an executed baseline notebook.
 
 The illustrative requirement screen leaves 14 structured-call configurations feasible and zero clarification configurations feasible within the 66-row baseline. The [eligibility audit](docs/BFCL_GUIDE.md#8-eligibility-and-comparability-audit) identifies GLM-4.6 (FC thinking), an excluded row that would satisfy all four clarification requirements.
 
