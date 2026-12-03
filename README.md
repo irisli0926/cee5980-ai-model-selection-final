@@ -2,7 +2,7 @@
 
 A reproducible case study of multiobjective model screening: how task requirements, preferences and constraints change a shortlist drawn from public Berkeley Function-Calling Leaderboard (BFCL) measurements.
 
-Canonical repository: https://github.com/scenariofour/cee5980-ai-model-selection
+**Submission copy.** This repository holds the code, frozen data, results and evidence cited in the CEE/ENGMT 5980 final report. The candidate-set robustness extension and task-check evidence cited in the report's Appendix A are on the [`work/irisli0926/robustness-evidence`](https://github.com/irisli0926/cee5980-ai-model-selection-final/tree/work/irisli0926/robustness-evidence) branch. Links to pull requests and to earlier repository addresses in HANDOFF.md, CHANGELOG.md and docs/ refer to the team's working repository, which is not public.
 
 ## Start with Codex
 
