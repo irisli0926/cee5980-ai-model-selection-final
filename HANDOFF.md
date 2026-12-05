@@ -158,6 +158,15 @@ Cross-check the course report against the integrated public source audit, result
 
 - PR: [#14](https://github.com/irisli0926/cee5980-ai-model-selection/pull/14).
 
+### 2026-12-05 — work/irisli0926/robustness-evidence (report close-out)
+
+- Owner: irisli0926. No public code, data, results, figures or analysis documents changed in this entry. The work below lives in ignored local folders.
+- Completed: ran a second preference round in which each participant set their own clarification, avoidance, cost and P95 limits under a computation rule fixed before any answers. The individual answers and calculations stay private. Revised the private course report to describe the round, state the clarification recommendation and its conditions, add an AI-use disclosure and order the authors by surname.
+- Validation: recomputed every participant's screen with exact rational arithmetic against the frozen source digest. One participant's own calculation matched to 12 decimal places. The report renders with a 10-page body, numbered figures and tables, and references beginning on page 11.
+- Open: teammates' sign-off on the revised report, a Word page check, individual Peer Review Forms and the group Gradescope submission by December 11. The xLAM task check remains unrun; a 4-bit local build of xLAM-2-32b-fc-r is available but differs from the benchmarked configuration.
+- Next: if the team runs the xLAM-2-32b-fc-r task check, use the existing six cases and scoring protocol and report the build source and quantization. Otherwise the report's statement that the xLAM configurations were not run stays accurate.
+- PR: continues [#1](https://github.com/irisli0926/cee5980-ai-model-selection-final/pull/1).
+
 ### Entry template
 
 Copy this template for your own branch; preserve existing entries.
