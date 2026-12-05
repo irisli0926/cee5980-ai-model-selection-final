@@ -17,6 +17,14 @@ Cross-check the course report against the integrated public source audit, result
 
 ## Task entries
 
+### 2026-11-21 — work/XinruiXu729/submission-audit-fixes
+
+- Owner: XinruiXu729. Files: docs/SENSITIVITY_AND_REVIEW.md, docs/ANALYSIS_AUDIT_2026-11-21.md, CHANGELOG.md and this entry.
+- Completed: audited requested revision `339b5b42fcb96194b1b49d3ebe744908879bbe68` independently, corrected stale integration/review status and recorded public numerical verification. Detailed submission findings and participant arithmetic remain in ignored local materials; the course-review package is not included in this branch.
+- Validation: all five requested reproduction commands completed in an isolated archive; seven tests passed; all 27 data/result/figure files were byte-identical. Checked documentation links, private exclusions and GitHub integration status. No analytical outputs changed. Original participant confirmations and final submission approvals were not independently verified.
+- Open and next: review the documentation PR and the separate candidate-set extension; settle eligibility policy before changing the baseline. The team must confirm its private report records and final submission requirements. No merge or course submission was performed.
+- PR: [#12](https://github.com/irisli0926/cee5980-ai-model-selection/pull/12).
+
 ### 2026-10-21 — work/scenariofour/shared-handoff
 
 - Files: HANDOFF.md, AGENTS.md, ONBOARDING.md, README.md, CHANGELOG.md.
@@ -134,6 +142,30 @@ Cross-check the course report against the integrated public source audit, result
 - Validation: reproduced `analysis.py` and `sensitivity.py`, ran `scripts/verify_baseline.py`, passed all seven sensitivity unit tests and all six notebook cells, checked the frozen input and confirmed that all 25 analyzed data, result and figure files were byte-identical after the run. Counts remain 109 source rows, 66 included rows, 30 and 22 Pareto rows, and 14 and 0 rows passing the illustrative screens.
 - Open and next: reconcile the report wording with the final reviewed draft and confirm individual contributions privately. The report should name the excluded GLM-4.6 counterexample and explain the unresolved zero-call score pattern. A broader eligibility rule would require an explicit follow-up decision and rerun.
 - Integration PR: [#9](https://github.com/irisli0926/cee5980-ai-model-selection/pull/9).
+
+### 2026-11-21 — work/irisli0926/robustness-audit
+
+- Owner: irisli0926. Added `scripts/decision_robustness_audit.py`, `docs/DECISION_ROBUSTNESS_AUDIT.md`, `results/decision_robustness_audit.json` and `figures/05_clarification_feasibility.png`, with README and changelog updates.
+- Completed: compared both eligibility changes singly and jointly at fixed weights, anchors and cutoffs. Reported Pareto membership changes, the full clarification feasibility step function and a worked linear value counterexample. The original 66-row baseline and its 30/22 Pareto counts remain the reference scenario. Inclusion of GLM-4.6 adds one feasible clarification candidate at the original limits in both scenarios in which it is admitted.
+- Validation: reproduced `analysis.py`, `sensitivity.py` and the new audit in an isolated verification directory. The independent baseline verifier and all seven sensitivity unit tests passed. The 27 data, result and figure files were byte-identical after regeneration. An exact decimal cross-check confirmed the eight Pareto and feasibility sets, 224 selected joint-threshold cases and the midpoint example. Reviewed the rendered boundary figure.
+- Open and next: verify eligibility for the intended setting before treating GLM-4.6 as an accepted candidate. The cause of the zero-call pattern is undetermined. Use the exact boundary to discuss which requirements the team considers firm.
+
+### 2026-12-03 — work/irisli0926/robustness-evidence
+
+- Owner: irisli0926. Carried forward the candidate-set runner, scenario JSON, boundary figure and Xinrui's independent analysis audit, preserving authorship. Updated the README and audit guide with a conditional test order and added the separate synthetic local test logs and scoring protocol under `docs/evidence/`.
+- Validation: reproduced the baseline, sensitivity and candidate-set runs in an isolated verification directory. All 27 data, result and figure hashes matched, the frozen input digest matched, seven sensitivity tests and the independent baseline verifier passed, and dependencies checked out. Verified the GLM benchmark margins and Qwen failure descriptions against their source records.
+- Next: review the public evidence PR. For any task pilot, verify the candidate's configuration and terms, then test actual writes, stored deadlines and acknowledgements on matched requests. The original benchmarks and current scope do not establish deployment readiness.
+
+- PR: [#14](https://github.com/irisli0926/cee5980-ai-model-selection/pull/14).
+
+### 2026-12-05 — work/irisli0926/robustness-evidence (report close-out)
+
+- Owner: irisli0926. No public code, data, results, figures or analysis documents changed in this entry. The work below lives in ignored local folders.
+- Completed: ran a second preference round in which each participant set their own clarification, avoidance, cost and P95 limits under a computation rule fixed before any answers. The individual answers and calculations stay private. Revised the private course report to describe the round, state the clarification recommendation and its conditions, add an AI-use disclosure and order the authors by surname.
+- Validation: recomputed every participant's screen with exact rational arithmetic against the frozen source digest. One participant's own calculation matched to 12 decimal places. The report renders with a 10-page body, numbered figures and tables, and references beginning on page 11.
+- Open: teammates' sign-off on the revised report, a Word page check, individual Peer Review Forms and the group Gradescope submission by December 11. The xLAM task check remains unrun; a 4-bit local build of xLAM-2-32b-fc-r is available but differs from the benchmarked configuration.
+- Next: if the team runs the xLAM-2-32b-fc-r task check, use the existing six cases and scoring protocol and report the build source and quantization. Otherwise the report's statement that the xLAM configurations were not run stays accurate.
+- PR: continues [#1](https://github.com/irisli0926/cee5980-ai-model-selection-final/pull/1).
 
 ### Entry template
 
